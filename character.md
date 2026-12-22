@@ -32,6 +32,7 @@ Other qualities of personal character also worth handing down include:
 - **Care for body and mind**: cherishing the body, sleep, and spirit, so that one can serve others and one's work over the long term.
 - **A sense of shame**: unease after doing wrong is the starting point of correction.
 - **Gratitude**: remembering kindness received and help borne, and being less ready to take everything as owed.
+- **Independent thinking**: not drifting with the current.
 
 The core of personal character is to live as a person who is **predictable, trustworthy, and able to keep improving**.
 
@@ -73,8 +74,9 @@ Other qualities of character toward others also worth handing down include:
 - **Care for the public**: cherishing public property, public space, and public rules.
 - **Repaying kindness and recognizing contribution**: remembering to return help received; labor and contribution should be rightly acknowledged.
 - **Peaceful resolution of conflict**: dialogue, mediation, and appeal first; violence kept as a last means, strictly limited.
-- **Civic responsibility**: caring about public affairs and taking part in rightful common life.
+- **Public spirit**: caring about public affairs, taking part in rightful common life, and being willing to bear responsibility beyond the range of personal interest.
 - **Goodwill across groups**: treating people of different places, occupations, faiths, and classes still as human beings.
+- **Not worshipping**: having the courage to question authority, and having the ability to hold to principle when the collective errs.
 
 The core of character toward others is that people **can trust one another, cooperate, and live together over the long term**.
 
