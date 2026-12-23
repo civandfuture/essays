@@ -1,6 +1,10 @@
 # Civilization, Society, and the Future: Essays
 
-This repository holds the essays and papers published at [civandfuture.com](https://civandfuture.com), one Markdown file each. The first essay is [Character: A General Account](https://civandfuture.com/essays/character/), in `character.md`.
+This repository holds the essays and papers published at [civandfuture.com](https://civandfuture.com), one Markdown file each. The essays are:
+
+- [Character: A General Account](https://civandfuture.com/essays/character/), in `character.md`
+- [Institutional Civilization: The Various Aspects](https://civandfuture.com/essays/institutions/), in `institutions.md`
+- [The Foundations of Civilization](https://civandfuture.com/essays/foundations/), in `foundations.md`
 
 The commit history is the revision record for everything here.
 
