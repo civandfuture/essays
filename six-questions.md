@@ -2,7 +2,7 @@
 
 - First published: 21 December 2026
 - Last revised: 21 December 2026
-- Topics: democracy, political economy, elections, education
+- Topics: democracy, elections, education, institutions
 
 The questions this series is working through.
 

@@ -5,6 +5,7 @@ This repository holds the essays and papers published at [civandfuture.com](http
 - [Character: A General Account](https://civandfuture.com/essays/character/), in `character.md`
 - [Institutional Civilization: The Various Aspects](https://civandfuture.com/essays/institutions/), in `institutions.md`
 - [The Foundations of Civilization](https://civandfuture.com/essays/foundations/), in `foundations.md`
+- [Political Economy: A First Account](https://civandfuture.com/essays/political-economy/), in `political-economy.md`
 - [Six Questions on Democracy](https://civandfuture.com/essays/six-questions/), in `six-questions.md`
 - [Education: A First Account](https://civandfuture.com/essays/education/), in `education.md`
 - [Biotechnology: A First Account](https://civandfuture.com/essays/biotechnology/), in `biotechnology.md`
